@@ -118,8 +118,4 @@ SELECT * FROM INVENTORY_MOVEMENTS ORDER BY MOVEMENT_ID DESC;
 - Role-based access control and least-privilege grants.
 - Automated unit tests with utPLSQL.
 - A REST interface using ORDS and a front end.
-- CI checks for SQL formatting and database migration validation.
-
-## License
-
-MIT. See `LICENSE` if you choose to add one before publishing.
+- CI checks for SQL formatting and database migration validation
